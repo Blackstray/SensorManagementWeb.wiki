@@ -4,4 +4,3 @@ Tai yra programa leidžianti stebėti skaitiklius esančius skirtingų paskirči
 
 Ši programa susideda iš 2 dalių, Website ir App. Šiame puslapyje bus aprašoma Website dalis.
 
-
