@@ -7,3 +7,6 @@ Sensor value types:
 
 ***
 Sensors location is specified through x, y coordinates.
+
+***
+Adding a new sensor:
